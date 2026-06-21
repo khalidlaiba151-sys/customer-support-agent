@@ -82,3 +82,17 @@ adk run customer-support-agent
 - "Where is my order, tracking number 1Z999AA1?" → routed to the shipping
   FAQ agent.
 - "What's the capital of France?" → routed to the decline node.
+
+- # customer-support-agent
+
+A graph-based ADK 2.0 workflow agent for a shipping company's customer
+support chat. Built with ADK's `Workflow` class rather than a single
+prompt-based agent, so the routing logic is explicit and deterministic.
+
+<img width="1893" height="926" alt="image" src="https://github.com/user-attachments/assets/58f7c349-fbaf-46f9-a649-68a1759c018a" />
+
+
+## How it works
+## How it works
+
+START -> START -> classifier_agent -> ...
