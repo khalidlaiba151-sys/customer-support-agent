@@ -1,0 +1,7 @@
+﻿.venv/
+__pycache__/
+*.pyc
+.env
+customer_support_agent/.adk/
+customer_support_agent/__pycache__/
+*.log
